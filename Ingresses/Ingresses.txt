@@ -1,0 +1,23 @@
+namespace	Name	Request Host	Path			Target service	Port	Ingress Class
+sias-auto	auto	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/auto(/|$)(.*)	sias-auto	sias-auto-svc	5000	nginx
+sias-bilhetes	bilhetes	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/bilhetes(/|$)(.*)	sias-bilhetes	sias-bilhetes-svc	5000	nginx
+sias-cobranca	cobranca	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/cobranca(/|$)(.*)	sias-cobranca	sias-cobranca-svc	5000	nginx
+sias-comissao	comissao	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/comissao(/|$)(.*)	sias-comissao	sias-comissao-svc	5000	nginx
+sias-cosseguro	cosseguro	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/cosseguro(/|$)(.*)	sias-cosseguro	sias-cosseguro-svc	5000	nginx
+sias-emissao	emissao	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/emissao(/|$)(.*)	sias-emissao	sias-emissao-svc	5000	nginx
+sias-federalvida	federalvida	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/federalvida(/|$)(.*)	sias-federalvida	sias-federalvida-svc	5000	nginx
+sias-geral	geral	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/geral(/|$)(.*)	sias-geral	sias-geral-svc	5000	nginx
+sias-loterico	loterico	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/loterico(/|$)(.*)	sias-loterico	sias-loterico-svc	5000	nginx
+sias-bilhetes	online-bilhete	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/online-bilhete(/|$)(.*)	sias-bilhetes	sias-online-bilhete-svc	5000	nginx
+sias-cobranca	online-cobranca	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/online-cobranca(/|$)(.*)	sias-cobranca	sias-online-cobranca-svc	5000	nginx
+sias-online-controledeprocessos	online-controledeprocessos	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/online-controledeprocessos(/|$)(.*)	sias-online-controledeprocessos	sias-online-controledeprocessos-svc	5000	nginx
+sias-online-frontend	online-frontend	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/online-frontend(/|$)(.*)	sias-online-frontend	sias-online-frontend-svc	5000	nginx
+sias-sinistro	online-sinistro	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/online-sinistro(/|$)(.*)	sias-sinistro	sias-online-sinistro-svc	5000	nginx
+sias-vidaazul	online-vidaazul	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/online-vidaazul(/|$)(.*)	sias-vidaazul	sias-online-vidaazul-svc	5000	nginx
+sias-vidaemgrupo	online-vidaemgrupo	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/online-vidaemgrupo(/|$)(.*)	sias-vidaemgrupo	sias-online-vidaemgrupo-svc	5000	nginx
+sias-outros	outros	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/outros(/|$)(.*)	sias-outros	sias-outros-svc	5000	nginx
+sias-pessoafisica	pessoafisica	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/pessoafisica(/|$)(.*)	sias-pessoafisica	sias-pessoafisica-svc	5000	nginx
+sias-sinistro	sinistro	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/sinistro(/|$)(.*)	sias-sinistro	sias-sinistro-svc	5000	nginx
+sias-vidaazul	vidaazul	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/vidaazul(/|$)(.*)	sias-vidaazul	sias-vidaazul-svc	5000	nginx
+sias-vidaemgrupo	vidaemgrupo	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/vidaemgrupo(/|$)(.*)	sias-vidaemgrupo	sias-vidaemgrupo-svc	5000	nginx
+sias-vidaempresarial	vidaempresarial	siashm.caixavidaeprevidencia.intranet	ImplementationSpecific	/vidaempresarial(/|$)(.*)	sias-vidaempresarial	sias-vidaempresarial-svc	5000	nginx
